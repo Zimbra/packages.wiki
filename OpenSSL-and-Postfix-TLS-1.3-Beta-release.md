@@ -58,13 +58,9 @@ ZCS 9.0.0
  
   `yum install zimbra-core-components zimbra-proxy-components`
 
-* Restart proxy and ZCS as zimbra user:
+* Restart ZCS as zimbra user:
 
    `   su - zimbra`
-
-   `zmproxyctl restart`
-
-   `zmmemcachedctl restart`
 
    `zmcontrol restart`
 
@@ -80,13 +76,9 @@ ZCS 9.0.0
 
   `yum install zimbra-apache-components zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-spell-components zimbra-store-components`
 
-* Restart mta and ZCS as zimbra user:
+* Restart ZCS as zimbra user:
 
   `  su - zimbra`
-
-  `zmmtactl restart`
-
-  `zmamavisdctl restart`
 
   `zmcontrol restart`
 
@@ -139,13 +131,9 @@ ZCS 9.0.0
 
   `apt-get install zimbra-core-components zimbra-proxy-components`
 
-* Restart proxy and ZCS as zimbra user:
+* Restart ZCS as zimbra user:
 
   `   su - zimbra`
-
-   `zmproxyctl restart`
-
-   `zmmemcachedctl restart`
 
    `zmcontrol restart`
 
@@ -157,13 +145,9 @@ ZCS 9.0.0
 
   `apt-get install zimbra-apache-components zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-spell-components zimbra-store-components`
 
-* Restart mta and ZCS as zimbra user:
+* Restart ZCS as zimbra user:
 
   `  su - zimbra`
-
-  `zmmtactl restart`
-
-  `zmamavisdctl restart`
 
   `zmcontrol restart`
 
