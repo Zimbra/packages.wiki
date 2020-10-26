@@ -1,5 +1,7 @@
 # What's New
 
+**NOTE**: Beta features are not supported and should not be installed on production systems. Beta modules have been provided for evaluation in lab environments only.
+
 Upgraded 3rd Party [OpenSSL](https://www.openssl.org/news/changelog.html#openssl-111) from version 1.0.2t to 1.1.1g.
 
 * OpenSSL 1.1.1g support for TLSv1.3
