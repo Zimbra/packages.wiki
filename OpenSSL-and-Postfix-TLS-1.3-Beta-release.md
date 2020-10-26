@@ -358,7 +358,7 @@ UBUNTU18
 
 `zimbra-core-components : 2.0.5-1zimbra8.8b1`
 
-`zimbra-zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.2-1zimbra8.7b1`
 
@@ -442,7 +442,7 @@ UBUNTU18
 
 `zimbra-core-components : 3.0.1-1zimbra8.8b1`
 
-`zimbra-zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.2-1zimbra8.7b1`
 
@@ -528,7 +528,7 @@ UBUNTU18
 
 `zimbra-core-components : 2.0.5-1zimbra8.8b1`
 
-`zimbra-zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.2-1zimbra8.7b1`
 
@@ -614,7 +614,7 @@ UBUNTU18
 
 `zimbra-core-components : 3.0.1-1zimbra8.8b1`
 
-`zimbra-zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.2-1zimbra8.7b1`
 
