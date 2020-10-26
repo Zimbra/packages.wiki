@@ -59,7 +59,8 @@ ZCS 9.0.0
   `yum install zimbra-core-components zimbra-proxy-components`
 
 * Restart proxy and ZCS as zimbra user:
-`   su - zimbra`
+
+   `   su - zimbra`
 
    `zmproxyctl restart`
 
