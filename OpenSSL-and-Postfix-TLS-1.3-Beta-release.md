@@ -18,7 +18,7 @@ ZCS 8.8.15
 
 `EOF`
 
-### Upgrade below packages on Proxy node for FOSS and NETWORK
+### Upgrade packages on Proxy node for FOSS and NETWORK
 * As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
 
   `yum clean metadata`
@@ -38,5 +38,42 @@ ZCS 8.8.15
 
    `zmcontrol restart`
 
+### Upgrade packages on MTA node for FOSS and NETWORK
 
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
 
+  `yum clean metadata`
+
+  `yum check-update`
+
+* Then upgrade the packages:
+
+  `yum install zimbra-apache-components zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-spell-components zimbra-store-components`
+
+* Restart mta and ZCS as zimbra user:
+
+  `  su - zimbra`
+
+  `zmmtactl restart`
+
+  `zmamavisdctl restart`
+
+  `zmcontrol restart`
+
+### Upgrade packages on Mailstore node for FOSS and NETWORK
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
+
+  `yum clean metadata`
+
+  `yum check-update`
+
+* Then upgrade the packages:
+
+  `yum install zimbra-apache-components zimbra-core-components zimbra-snmp-components zimbra-spell-components zimbra-store-components`
+
+* Restart ZCS as zimbra user:
+
+  `  su - zimbra`
+
+  `zmcontrol restart`
+  
