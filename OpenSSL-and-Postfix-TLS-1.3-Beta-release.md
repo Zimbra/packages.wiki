@@ -167,7 +167,7 @@ ZCS 9.0.0
 
   `zmcontrol restart`
 
-## 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, UBUNTU14, UBUNTU16, UBUNTU18
+## ZCS 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, UBUNTU14, UBUNTU16, UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
@@ -251,7 +251,7 @@ ZCS 9.0.0
 
 `zimbra-ldap-components : 1.0.5-1zimbra8.8b1`
 
-## 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, UBUNTU14, UBUNTU16, UBUNTU18
+## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, UBUNTU14, UBUNTU16, UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
@@ -335,7 +335,7 @@ ZCS 9.0.0
 
 `zimbra-ldap-components : 1.0.5-1zimbra8.8b1`
 
-## 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
+## ZCS 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
@@ -420,3 +420,90 @@ ZCS 9.0.0
 `zimbra-store-components : 1.0.2-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.5-1zimbra8.8b1`
+
+## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
+
+### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
+
+`zimbra-openssl : 1.1.1g-1zimbra8.7b3`
+
+`zimbra-postfix : 3.5.6-1zimbra8.7b2`
+
+`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+
+`zimbra-mariadb : 10.1.25-1zimbra8.7b2`
+
+`zimbra-heimdal : 1.5.3-1zimbra8.7b2`
+
+`zimbra-curl : 7.49.1-1zimbra8.7b2`
+
+`zimbra-perl-net-ssleay : 1.88-1zimbra8.7b1`
+
+`zimbra-unbound : 1.11.0-1zimbra8.7b1`
+
+`zimbra-apr-util : 1.6.1-1zimbra8.7b1`
+
+`zimbra-perl-dbd-mysql : 4.050-1zimbra8.7b3`
+
+`zimbra-net-snmp : 5.8-1zimbra8.7b2`
+
+`zimbra-perl-crypt-openssl-random : 0.11-1zimbra8.7b2`
+
+`zimbra-perl-crypt-openssl-rsa : 0.31-1zimbra8.7b1`
+
+`zimbra-cyrus-sasl : 2.1.26-1zimbra8.7b2`
+
+`zimbra-openldap : 2.4.49-1zimbra8.8b3`
+
+`zimbra-opendkim : 2.10.3-1zimbra8.7b3`
+
+`zimbra-clamav  : 0.102.2-1zimbra8.8b2`
+
+`zimbra-perl-io-socket-ssl : 2.068-1zimbra8.7b2`
+
+`zimbra-perl-net-http : 6.09-1zimbra8.7b3`
+
+`zimbra-perl-libwww : 6.13-1zimbra8.7b3`
+
+`zimbra-perl-lwp-protocol-https : 6.06-1zimbra8.7b3`
+
+`zimbra-perl-xml-parser : 2.44-1zimbra8.7b3`
+
+`zimbra-perl-soap-lite : 1.19-1zimbra8.7b3`
+
+`zimbra-perl-xml-sax-expat : 0.51-1zimbra8.7b3`
+
+`zimbra-perl-xml-simple : 2.25-1zimbra8.7b2`
+
+`zimbra-perl-mail-dkim : 0.40-1zimbra8.7b2`
+
+`zimbra-perl-mail-spamassassin : 3.4.4-1zimbra8.8b3`
+
+`zimbra-spamassassin-rules : 1.0.0-1zimbra8.8b3`
+
+`zimbra-perl-innotop : 1.9.1-1zimbra8.7b3`
+
+`zimbra-httpd : 2.4.38-1zimbra8.7b2`
+
+`zimbra-php : 7.3.1-1zimbra8.7b5`
+
+`zimbra-perl : 1.0.5-1zimbra8.7b1`
+
+`zimbra-dnscache-components : 1.0.1-1zimbra8.7b1`
+
+`zimbra-apache-components : 2.0.2-1zimbra8.8b1`
+
+`zimbra-spell-components : 2.0.2-1zimbra8.8b1`
+
+`zimbra-snmp-components : 1.0.2-1zimbra8.7b1`
+
+`zimbra-mta-components : 1.0.9-1zimbra8.8b1`
+
+`zimbra-core-components : 3.0.1-1zimbra8.8b1`
+
+`zimbra-zimbra-proxy-components : 1.0.5-1zimbra8.8b1`
+
+`zimbra-store-components : 1.0.2-1zimbra8.7b1`
+
+`zimbra-ldap-components : 1.0.5-1zimbra8.8b1`
+
