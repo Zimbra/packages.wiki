@@ -1,3 +1,16 @@
+# What's New
+
+Upgraded 3rd Party [OpenSSL](https://www.openssl.org/news/changelog.html#openssl-111) from version 1.0.2t to 1.1.1g.
+
+* OpenSSL 1.1.1g support for TLSv1.3
+
+* FIPS module not support in OpenSSL 1.1.1g
+
+Upgraded 3rd Party [Postfix](http://www.postfix.org/announcements/postfix-3.5.6.html) from version 3.1.1 to 3.5.6.
+
+* Postfix 3.5.6 support for TLSv1.3
+
+
 # Redhat
 ## Configure the yum repository
 You must add your local repository to your RHEL/CentOS Configuration :
