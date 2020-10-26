@@ -188,7 +188,7 @@ ZCS 9.0.0
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.7.1-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
@@ -272,7 +272,7 @@ ZCS 9.0.0
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.7.1-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
@@ -356,7 +356,7 @@ ZCS 9.0.0
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.7.1-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
@@ -442,7 +442,7 @@ ZCS 9.0.0
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.7.1-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
