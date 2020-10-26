@@ -17,7 +17,9 @@ Upgraded 3rd Party [Postfix](http://www.postfix.org/announcements/postfix-3.5.6.
 ## Configure the yum repository
 You must add your local repository to your RHEL/CentOS Configuration :
 
-ZCS 8.8.15
+**ZCS 8.8.15**
+
+RHEL6
 
 `root@zimbra8815:~# cat > /etc/yum.repos.d/zimbra.repo <<EOF`
 
@@ -25,7 +27,7 @@ ZCS 8.8.15
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/8815-tls1_3-beta/rhel\$releasever`
+`baseurl=https://repo.zimbra.com/rpm/8815-tls1_3-beta/rhel6`
 
 `gpgcheck=1`
 
@@ -33,7 +35,41 @@ ZCS 8.8.15
 
 `EOF`
 
-ZCS 9.0.0
+RHEL7
+
+`root@zimbra8815:~# cat > /etc/yum.repos.d/zimbra.repo <<EOF`
+
+`[zimbra]`
+
+`name=Zimbra RPM Repository`
+
+`baseurl=https://repo.zimbra.com/rpm/8815-tls1_3-beta/rhel7`
+
+`gpgcheck=1`
+
+`enabled=1 `
+
+`EOF`
+
+RHEL8
+
+`root@zimbra8815:~# cat > /etc/yum.repos.d/zimbra.repo <<EOF`
+
+`[zimbra]`
+
+`name=Zimbra RPM Repository`
+
+`baseurl=https://repo.zimbra.com/rpm/8815-tls1_3-beta/rhel8`
+
+`gpgcheck=1`
+
+`enabled=1 `
+
+`EOF`
+
+**ZCS 9.0.0**
+
+RHEL6
 
 `root@zimbra90:~# cat > /etc/yum.repos.d/zimbra.repo <<EOF`
 
@@ -41,13 +77,46 @@ ZCS 9.0.0
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/90-tls1_3-beta/rhel\$releasever`
+`baseurl=https://repo.zimbra.com/rpm/90-tls1_3-beta/rhel6`
 
 `gpgcheck=1`
 
 `enabled=1 `
 
 `EOF`
+
+RHEL7
+
+`root@zimbra90:~# cat > /etc/yum.repos.d/zimbra.repo <<EOF`
+
+`[zimbra]`
+
+`name=Zimbra RPM Repository`
+
+`baseurl=https://repo.zimbra.com/rpm/90-tls1_3-beta/rhel7`
+
+`gpgcheck=1`
+
+`enabled=1 `
+
+`EOF`
+
+RHEL8
+
+`root@zimbra90:~# cat > /etc/yum.repos.d/zimbra.repo <<EOF`
+
+`[zimbra]`
+
+`name=Zimbra RPM Repository`
+
+`baseurl=https://repo.zimbra.com/rpm/90-tls1_3-beta/rhel8`
+
+`gpgcheck=1`
+
+`enabled=1 `
+
+`EOF`
+
 
 ### Upgrade packages on Proxy node for FOSS and NETWORK
 * As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
@@ -58,7 +127,7 @@ ZCS 9.0.0
 
 * Then upgrade the packages:
  
-  `yum install zimbra-core-components zimbra-proxy-components`
+  `yum install zimbra-core-components zimbra-proxy-components zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -76,7 +145,7 @@ ZCS 9.0.0
 
 * Then upgrade the packages:
 
-  `yum install zimbra-apache-components zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-spell-components zimbra-store-components`
+  `yum install zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -105,7 +174,9 @@ ZCS 9.0.0
 
 ## Configure the sources list
 
-ZCS 8.8.15
+**ZCS 8.8.15**
+
+UBUNTU14
 
 `root@zimbra8815:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
@@ -115,7 +186,29 @@ ZCS 8.8.15
 
 `EOF`
 
-ZCS 9.0.0
+UBUNTU16
+
+`root@zimbra8815:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
+
+`deb     [arch=amd64] https://repo.zimbra.com/apt/8815-tls1_3-beta xenial zimbra`
+
+`deb-src [arch=amd64] https://repo.zimbra.com/apt/8815-tls1_3-beta xenial zimbra`
+
+`EOF`
+
+UBUNTU18
+
+`root@zimbra8815:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
+
+`deb     [arch=amd64] https://repo.zimbra.com/apt/8815-tls1_3-beta bionic zimbra`
+
+`deb-src [arch=amd64] https://repo.zimbra.com/apt/8815-tls1_3-beta bionic zimbra`
+
+`EOF`
+
+**ZCS 9.0.0**
+
+UBUNTU14
 
 `root@zimbra90:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
@@ -125,13 +218,33 @@ ZCS 9.0.0
 
 `EOF`
 
+UBUNTU16
+
+`root@zimbra90:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
+
+`deb     [arch=amd64] https://repo.zimbra.com/apt/90-tls1_3-beta xenial zimbra`
+
+`deb-src [arch=amd64] https://repo.zimbra.com/apt/90-tls1_3-beta xenial zimbra`
+
+`EOF`
+
+UBUNTU18
+
+`root@zimbra90:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
+
+`deb     [arch=amd64] https://repo.zimbra.com/apt/90-tls1_3-beta bionic zimbra`
+
+`deb-src [arch=amd64] https://repo.zimbra.com/apt/90-tls1_3-beta bionic zimbra`
+
+`EOF`
+
 ### Upgrade packages on Proxy node for FOSS and NETWORK
 
 * Upgrade the packages:
 
   `apt-get update `
 
-  `apt-get install zimbra-core-components zimbra-proxy-components`
+  `apt-get install zimbra-core-components zimbra-proxy-components zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -145,7 +258,7 @@ ZCS 9.0.0
 
   `apt-get update `
 
-  `apt-get install zimbra-apache-components zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-spell-components zimbra-store-components`
+  `apt-get install zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
