@@ -2,11 +2,9 @@
 
 **NOTE**: Beta features are not supported and should not be installed on production systems. Beta modules have been provided for evaluation in lab environments only.
 
-Upgraded 3rd Party [OpenSSL](https://www.openssl.org/news/changelog.html#openssl-111) from version 1.0.2t to 1.1.1g.
+Upgraded 3rd Party [OpenSSL](https://www.openssl.org/news/changelog.html#openssl-111) from version 1.0.2t to 1.1.1h.
 
-* OpenSSL 1.1.1g support for TLSv1.3
-
-* FIPS module not support in OpenSSL 1.1.1g
+* OpenSSL 1.1.1h support for TLSv1.3
 
 Upgraded 3rd Party [Postfix](http://www.postfix.org/announcements/postfix-3.5.6.html) from version 3.1.1 to 3.5.6.
 
@@ -284,11 +282,11 @@ UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
-`zimbra-openssl : 1.1.1g-1zimbra8.7b3`
+`zimbra-openssl : 1.1.1h-1zimbra8.7b3`
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.7.1-1zimbra8.8b2`
+`zimbra-nginx : 1.19.0-1zimbra8.8b1`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
@@ -368,11 +366,11 @@ UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
-`zimbra-openssl : 1.1.1g-1zimbra8.7b3`
+`zimbra-openssl : 1.1.1h-1zimbra8.7b3`
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.7.1-1zimbra8.8b2`
+`zimbra-nginx : 1.19.0-1zimbra8.8b1`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
@@ -452,11 +450,11 @@ UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
-`zimbra-openssl : 1.1.1g-1zimbra8.7b3`
+`zimbra-openssl : 1.1.1h-1zimbra8.7b3`
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.7.1-1zimbra8.8b2`
+`zimbra-nginx : 1.19.0-1zimbra8.8b1`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
@@ -538,11 +536,11 @@ UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
-`zimbra-openssl : 1.1.1g-1zimbra8.7b3`
+`zimbra-openssl : 1.1.1h-1zimbra8.7b3`
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b2`
 
-`zimbra-nginx : 1.7.1-1zimbra8.8b2`
+`zimbra-nginx : 1.19.0-1zimbra8.8b1`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b2`
 
