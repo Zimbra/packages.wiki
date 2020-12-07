@@ -629,3 +629,117 @@ UBUNTU18
 
 `zimbra-proxy-patch : 9.0.0.1607238194.p10-1`
 
+## Enable FIPS Mode in RHEL6/RHEL7
+
+1. Confirm that the current openssl version supports fips:
+
+   `$ /opt/zimbra/common/bin/openssl version`
+
+    `OpenSSL 1.1.1h FIPS 22 Sep 2020`
+
+
+2. Check the output of the following command. It shows if the kernel is already configured for FIPs. It will show 0 if it is NOT enabled.
+
+   `$ cat /proc/sys/crypto/fips_enabled`
+
+    `0`
+
+3. Take a backup of the output ‘blkid’ and ‘df -h’ just in case it is needed for future issues.
+
+
+   `$ blkid > /var/tmp/blkid_bkp_$(date '+%Y_%m_%d')`
+
+   `$ df -h > /var/tmp/df_bkp__$(date '+%Y_%m_%d')`
+
+
+4. In `/etc/sysconfig/prelink` check if the prelink is disabled. This can be done by configuring `PRELINKING=no` in the configuration file.
+
+5. Install the dracut-fips.
+
+   `yum install dracut-fips`
+
+6. Take a backup of the current initramfs.
+
+   `$ cp -p /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r).backup`
+
+    Ensure the backup of the initramfs has been created.
+   
+7. Recreate the initramfs file:
+
+   `$ dracut -f`
+
+8. Modify the kernel command line of the current kernel in the `/etc/default/grub`, on the `GRUB_CMDLINE_LINUX` line add the following option at the end of the line: `fips=1 boot=/dev/sda1`. Here `/dev/sda1` is boot partition. 
+ 
+   `$ cat /etc/default/grub | grep GRUB_CMDLINE_LINUX=`
+
+   `GRUB_CMDLINE_LINUX="crashkernel=auto rd.lvm.lv=centos/root rd.lvm.lv=centos/swap rhgb quiet net.ifnames=0 biosdevname=0 fips=1 boot=/dev/sda1`
+
+9. Rebuilding the grub.cfg file as follow:
+
+   `$ grub2-mkconfig -o /boot/grub2/grub.cfg`
+
+10. Reboot your system.
+
+    `$ shutdown -r now`
+
+11. Finally check again if FIPs is now enabled. It will show 1 if it is enabled.
+
+    `$ cat /proc/sys/crypto/fips_enabled`
+
+     `1`
+
+12.  Try creating an MD5 hash, which isn’t allowed under FIPS, and you should be greeted with an error message. That tells you that FIPS is working:
+
+     `$ /opt/zimbra/common/bin/openssl md5 /dev/null`
+
+      `Error setting digest`
+
+      `139634625394496:error:060800C8:digital envelope routines:EVP_DigestInit_ex:disabled for FIPS:crypto/evp/digest.c:135:`
+
+
+## Enable FIPS Mode in RHEL8
+
+1. Confirm that the current openssl version supports fips:
+
+   `$ /opt/zimbra/common/bin/openssl version`
+
+    `OpenSSL 1.1.1h FIPS 22 Sep 2020`
+
+2. A command-line tool called `fips-mode-setup` changes the system to FIPS mode. First, check whether FIPS mode is already enabled:
+
+   `$ sudo fips-mode-setup --check`
+
+    `Installation of FIPS modules is not completed.`
+
+    `FIPS mode is disabled.`
+
+3. You will see a message informing you that FIPS mode is not yet enabled. Next, pass the --enable flag to the fips-mode-setup command to turn on FIPS mode:
+
+   `$ sudo fips-mode-setup --enable`
+
+    `Kernel initramdisks are being regenerated. This might take some time.`
+
+    `Setting system policy to FIPS`
+
+    `Note: System-wide crypto policies are applied on application start-up.`
+
+    `It is recommended to restart the system for the change of policies to fully take place.`
+
+    `FIPS mode will be enabled.`
+
+    `Please reboot the system for the settings to take effect.`
+
+4.  You will see a message that says that FIPS mode will be enabled, but that it requires a reboot. After rebooting, check the status again and you should see that FIPS mode is now enabled: 
+
+     `$ sudo fips-mode-setup --check`
+
+     `FIPS mode is enabled.`
+
+5.  Try creating an MD5 hash, which isn’t allowed under FIPS, and you should be greeted with an error message. That tells you that FIPS is working:
+
+     `$ /opt/zimbra/common/bin/openssl md5 /dev/null`
+
+      `Error setting digest`
+
+      `139634625394496:error:060800C8:digital envelope routines:EVP_DigestInit_ex:disabled for FIPS:crypto/evp/digest.c:135:`
+
