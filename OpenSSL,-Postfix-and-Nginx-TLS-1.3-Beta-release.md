@@ -128,7 +128,7 @@ RHEL8
 
 * Then upgrade the packages:
  
-  `yum install zimbra-core-components zimbra-proxy-components zimbra-snmp-components`
+  `yum install zimbra-proxy-patch zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -245,7 +245,7 @@ UBUNTU18
 
   `apt-get update `
 
-  `apt-get install zimbra-core-components zimbra-proxy-components zimbra-snmp-components`
+  `apt-get install zimbra-proxy-patch zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -365,6 +365,8 @@ UBUNTU18
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
+`zimbra-proxy-patch : 8.8.15.1607238266.p17-1`
+
 ## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, UBUNTU14, UBUNTU16, UBUNTU18
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
@@ -448,6 +450,8 @@ UBUNTU18
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
+
+`zimbra-proxy-patch : 9.0.0.1607238194.p10-1`
 
 ## ZCS 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
 
@@ -535,6 +539,8 @@ UBUNTU18
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
+`zimbra-proxy-patch : 8.8.15.1607238266.p17-1`
+
 ## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
@@ -620,4 +626,6 @@ UBUNTU18
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
+
+`zimbra-proxy-patch : 9.0.0.1607238194.p10-1`
 
