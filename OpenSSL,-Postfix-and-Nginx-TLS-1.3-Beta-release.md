@@ -10,6 +10,9 @@ Upgraded 3rd Party [Postfix](http://www.postfix.org/announcements/postfix-3.5.6.
 
 * Postfix 3.5.6 support for TLSv1.3
 
+Upgraded 3rd Party [Nginx](http://nginx.org/en/CHANGES) from version 1.7.1 to 1.19.0
+
+* Nginx 1.19.0 support for TLSv1.3
 
 # Redhat
 ## Configure the yum repository
