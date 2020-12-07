@@ -118,9 +118,27 @@ RHEL8
 
 `EOF`
 
+## Installing Zimbra packages with system package upgrades
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the repository:
+
+  `yum clean metadata`
+
+  `yum check-update`
+
+* Then ask yum to update available packages:
+
+  `yum update`
+
+* Restart ZCS as `zimbra` user:
+
+   `   su - zimbra`
+
+   `zmcontrol restart`
+
+## Installing Zimbra packages individually
 
 ### Upgrade packages on Proxy node for FOSS and NETWORK
-* As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the repository:
 
   `yum clean metadata`
 
@@ -130,7 +148,7 @@ RHEL8
  
   `yum install zimbra-proxy-patch zimbra-snmp-components`
 
-* Restart ZCS as zimbra user:
+* Restart ZCS as `zimbra` user:
 
    `   su - zimbra`
 
@@ -138,7 +156,7 @@ RHEL8
 
 ### Upgrade packages on MTA node for FOSS and NETWORK
 
-* As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the repository:
 
   `yum clean metadata`
 
@@ -155,7 +173,7 @@ RHEL8
   `zmcontrol restart`
 
 ### Upgrade packages on Mailstore node for FOSS and NETWORK
-* As root, first clear the yum cache and check for updates so the server sees all updated packages in the patch repository:
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the repository:
 
   `yum clean metadata`
 
@@ -164,6 +182,23 @@ RHEL8
 * Then upgrade the packages:
 
   `yum install zimbra-apache-components zimbra-core-components zimbra-snmp-components zimbra-spell-components zimbra-store-components`
+
+* Restart ZCS as zimbra user:
+
+  `  su - zimbra`
+
+  `zmcontrol restart`
+
+### Upgrade packages on LDAP node for FOSS and NETWORK
+* As root, first clear the yum cache and check for updates so the server sees all updated packages in the repository:
+
+  `yum clean metadata`
+
+  `yum check-update`
+
+* Then upgrade the packages:
+
+  `yum install zimbra-ldap-components`
 
 * Restart ZCS as zimbra user:
 
@@ -239,6 +274,25 @@ UBUNTU18
 
 `EOF`
 
+## Installing zimbra packages with system package upgrades
+
+* As `root`, check for updates so the so the server sees all updated packages in the repository:
+
+  `apt-get update`
+
+* Then update available packages:
+
+  `apt-get upgrade`
+
+* Restart ZCS as `zimbra` user:
+
+   `   su - zimbra`
+
+   `zmcontrol restart`
+
+
+## Installing zimbra packages individually
+
 ### Upgrade packages on Proxy node for FOSS and NETWORK
 
 * Upgrade the packages:
@@ -274,6 +328,20 @@ UBUNTU18
    `apt-get update `
 
   `apt-get install zimbra-apache-components zimbra-core-components zimbra-snmp-components zimbra-spell-components zimbra-store-components`
+
+* Restart ZCS as zimbra user:
+
+  `  su - zimbra`
+
+  `zmcontrol restart`
+
+### Upgrade packages on LDAP node for FOSS and NETWORK
+
+* Upgrade the packages:
+
+   `apt-get update `
+
+  `apt-get install zimbra-ldap-components`
 
 * Restart ZCS as zimbra user:
 
