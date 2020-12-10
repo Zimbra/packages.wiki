@@ -697,7 +697,72 @@ UBUNTU18
 
 `zimbra-proxy-patch : 9.0.0.1607238194.p10-1`
 
-## Enable FIPS Mode in RHEL6/RHEL7
+## Enable FIPS Mode in RHEL6
+
+1. Confirm that the current openssl version supports fips:
+
+   `$ /opt/zimbra/common/bin/openssl version`
+
+    `OpenSSL 1.1.1h FIPS 22 Sep 2020`
+
+
+2. Check the output of the following command. It shows if the kernel is already configured for FIPs. It will show 0 if it is NOT enabled.
+
+   `$ cat /proc/sys/crypto/fips_enabled`
+
+    `0`
+
+3. Take a backup of the output ‘blkid’ and ‘df -h’ just in case it is needed for future issues.
+
+
+   `$ blkid > /var/tmp/blkid_bkp_$(date '+%Y_%m_%d')`
+
+   `$ df -h > /var/tmp/df_bkp__$(date '+%Y_%m_%d')`
+
+
+4. In `/etc/sysconfig/prelink` check if the prelink is disabled. This can be done by configuring `PRELINKING=no` in the configuration file.
+
+    Run command prelink and revert binaries and libraries to their original content before they were prelinked.
+   
+    `prelink -u -a`
+
+5. Install the dracut-fips.
+
+   `yum install dracut-fips`
+
+6. Take a backup of the current initramfs.
+
+   `$ cp -p /boot/initramfs-$(uname -r).img /boot/initramfs-$(uname -r).backup`
+
+    Ensure the backup of the initramfs has been created.
+   
+7. Recreate the initramfs file:
+
+   `$ dracut -f`
+
+8. Edit `/etc/grub.conf` and append `fips=1 boot=/dev/sda1` to the kernel line: . Here `/dev/sda1` is boot partition. 
+
+9. Reboot your system.
+
+    `$ shutdown -r now`
+
+10. Finally check again if FIPs is now enabled. It will show 1 if it is enabled.
+
+    `$ cat /proc/sys/crypto/fips_enabled`
+
+     `1`
+
+11.  Try creating an MD5 hash, which isn’t allowed under FIPS, and you should be greeted with an error message. That tells you that FIPS is working:
+
+     `$ /opt/zimbra/common/bin/openssl md5 /dev/null`
+
+      `Error setting digest`
+
+      `139634625394496:error:060800C8:digital envelope routines:EVP_DigestInit_ex:disabled for FIPS:crypto/evp/digest.c:135:`
+
+
+
+## Enable FIPS Mode in RHEL7
 
 1. Confirm that the current openssl version supports fips:
 
