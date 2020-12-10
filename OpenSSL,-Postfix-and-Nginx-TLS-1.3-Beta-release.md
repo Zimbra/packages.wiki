@@ -787,6 +787,10 @@ UBUNTU18
 
 4. In `/etc/sysconfig/prelink` check if the prelink is disabled. This can be done by configuring `PRELINKING=no` in the configuration file.
 
+    Run command prelink and revert binaries and libraries to their original content before they were prelinked.
+   
+    `prelink -u -a`
+
 5. Install the dracut-fips.
 
    `yum install dracut-fips`
