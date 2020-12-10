@@ -880,6 +880,15 @@ UBUNTU18
 
       `139634625394496:error:060800C8:digital envelope routines:EVP_DigestInit_ex:disabled for FIPS:crypto/evp/digest.c:135:`
 
+## Set below configurations after FIPS enabled
+
+1.  `$ zmlocalconfig -e ldap_starttls_supported=0`
+
+2.  `$ postconf -e "lmtp_tls_fingerprint_digest = sha256"`
+
+3.  `$ zmcontrol restart`
+
+
 ## How to configure TLS 1.3
 
  1. Add `TLSv1.3` to exist `zimbraReverseProxySSLProtocols`
