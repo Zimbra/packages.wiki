@@ -255,6 +255,8 @@ UBUNTU18
 
 `zimbra-proxy-components : 1.0.6-1zimbra8.8b1`
 
+`zimbra-proxy-patch : 8.8.15.1607930110.p17-1`
+
 
 ## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, RHEL8, UBUNTU14, UBUNTU16, UBUNTU18
 
@@ -263,6 +265,8 @@ UBUNTU18
 `zimbra-nginx : 1.19.0-1zimbra8.8b1`
 
 `zimbra-proxy-components : 1.0.6-1zimbra8.8b1`
+
+`zimbra-proxy-patch : 9.0.0.1607929581.p10-1`
 
 
 ## How to configure TLS 1.3
