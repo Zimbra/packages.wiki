@@ -357,7 +357,7 @@ UBUNTU18
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b3`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.19.0-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b3`
 
@@ -427,13 +427,17 @@ UBUNTU18
 
 `zimbra-core-components : 2.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.6-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 8.8.15.1607238266.p17-1`
+`zimbra-proxy-patch : 8.8.15.1611806486.p18-1`
+
+`zimbra-common-core-jar : 8.8.15.1611802800-1`
+
+`zimbra-mbox-store-libs  : 8.8.15.1611802676-1`
 
 ## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL6, RHEL7, UBUNTU14, UBUNTU16, UBUNTU18
 
@@ -443,7 +447,7 @@ UBUNTU18
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b3`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.19.0-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b3`
 
@@ -513,13 +517,17 @@ UBUNTU18
 
 `zimbra-core-components : 3.0.2-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.6-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 9.0.0.1607238194.p10-1`
+`zimbra-proxy-patch : 9.0.0.1611806590.p11-1`
+
+`zimbra-common-core-jar : 9.0.0.1611805259-1`
+
+`zimbra-mbox-store-libs  : 9.0.0.1611805410-1`
 
 ## ZCS 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
 
@@ -529,7 +537,7 @@ UBUNTU18
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b3`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.19.0-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b3`
 
@@ -601,13 +609,17 @@ UBUNTU18
 
 `zimbra-core-components : 2.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.6-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 8.8.15.1607238266.p17-1`
+`zimbra-proxy-patch : 8.8.15.1611806486.p18-1`
+
+`zimbra-common-core-jar : 8.8.15.1611802800-1`
+
+`zimbra-mbox-store-libs  : 8.8.15.1611802676-1`
 
 ## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
 
@@ -617,7 +629,7 @@ UBUNTU18
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b3`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b1`
+`zimbra-nginx : 1.19.0-1zimbra8.8b2`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b3`
 
@@ -689,13 +701,17 @@ UBUNTU18
 
 `zimbra-core-components : 3.0.2-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.6-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 9.0.0.1607238194.p10-1`
+`zimbra-proxy-patch : 9.0.0.1611806590.p11-1`
+
+`zimbra-common-core-jar : 9.0.0.1611805259-1`
+
+`zimbra-mbox-store-libs  : 9.0.0.1611805410-1`
 
 ## Enable FIPS Mode in RHEL6
 
