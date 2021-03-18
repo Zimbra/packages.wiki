@@ -311,7 +311,7 @@ UBUNTU18
 
   `apt-get update `
 
-  `apt-get install zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-snmp-components`
+  `apt-get install zimbra-mta-patch zimbra-dnscache-components zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -325,7 +325,7 @@ UBUNTU18
 
    `apt-get update `
 
-  `apt-get install zimbra-apache-components zimbra-core-components zimbra-snmp-components zimbra-spell-components zimbra-store-components`
+  `apt-get install zimbra-patch zimbra-apache-components zimbra-snmp-components zimbra-spell-components `
 
 * Restart ZCS as zimbra user:
 
@@ -547,7 +547,7 @@ UBUNTU18
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b3`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b2`
+`zimbra-nginx : 1.19.0-1zimbra8.8b3`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b3`
 
@@ -573,7 +573,7 @@ UBUNTU18
 
 `zimbra-openldap : 2.4.49-1zimbra8.8b4`
 
-`zimbra-opendkim : 2.10.3-1zimbra8.7b4`
+`zimbra-opendkim : 2.10.3-1zimbra8.7b5`
 
 `zimbra-clamav  : 0.102.2-1zimbra8.8b3`
 
@@ -601,37 +601,39 @@ UBUNTU18
 
 `zimbra-perl-innotop : 1.9.1-1zimbra8.7b4`
 
-`zimbra-httpd : 2.4.38-1zimbra8.7b3`
+`zimbra-httpd : 2.4.46-1zimbra8.7b3`
 
-`zimbra-php : 7.3.1-1zimbra8.7b6`
+`zimbra-php : 7.3.25-1zimbra8.7b3`
 
 `zimbra-perl : 1.0.6-1zimbra8.7b1`
 
 `zimbra-dnscache-components : 1.0.2-1zimbra8.7b1`
 
-`zimbra-apache-components : 2.0.3-1zimbra8.8b1`
+`zimbra-apache-components : 2.0.4-1zimbra8.8b1`
 
-`zimbra-spell-components : 2.0.3-1zimbra8.8b1`
+`zimbra-spell-components : 2.0.4-1zimbra8.8b1`
 
 `zimbra-snmp-components : 1.0.3-1zimbra8.7b1`
 
-`zimbra-mta-components : 1.0.10-1zimbra8.8b1`
+`zimbra-mta-components : 1.0.11-1zimbra8.8b1`
 
-`zimbra-core-components : 2.0.6-1zimbra8.8b1`
+`zimbra-core-components : 2.0.7-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.8-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 8.8.15.1611806486.p18-1`
+`zimbra-proxy-patch : 8.8.15.1616046236.p20-1`
 
-`zimbra-common-core-jar : 8.8.15.1611802800-1`
+`zimbra-mta-patch : 8.8.15.1616046236.p20-1`
 
-`zimbra-mbox-store-libs  : 8.8.15.1611802676-1`
+`zimbra-common-core-jar : 8.8.15.1615973182-1`
 
-## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
+`zimbra-mbox-store-libs  : 8.8.15.1615887031-1`
+
+## ZCS 9.0.0 OpenSSL and Postfix TLS 1.3 Packages for RHEL8
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
@@ -639,7 +641,7 @@ UBUNTU18
 
 `zimbra-postfix : 3.5.6-1zimbra8.7b3`
 
-`zimbra-nginx : 1.19.0-1zimbra8.8b2`
+`zimbra-nginx : 1.19.0-1zimbra8.8b3`
 
 `zimbra-mariadb : 10.1.25-1zimbra8.7b3`
 
@@ -665,7 +667,7 @@ UBUNTU18
 
 `zimbra-openldap : 2.4.49-1zimbra8.8b4`
 
-`zimbra-opendkim : 2.10.3-1zimbra8.7b4`
+`zimbra-opendkim : 2.10.3-1zimbra8.7b5`
 
 `zimbra-clamav  : 0.102.2-1zimbra8.8b3`
 
@@ -693,35 +695,37 @@ UBUNTU18
 
 `zimbra-perl-innotop : 1.9.1-1zimbra8.7b4`
 
-`zimbra-httpd : 2.4.38-1zimbra8.7b3`
+`zimbra-httpd : 2.4.46-1zimbra8.7b3`
 
-`zimbra-php : 7.3.1-1zimbra8.7b6`
+`zimbra-php : 7.3.25-1zimbra8.7b3`
 
 `zimbra-perl : 1.0.6-1zimbra8.7b1`
 
 `zimbra-dnscache-components : 1.0.2-1zimbra8.7b1`
 
-`zimbra-apache-components : 2.0.3-1zimbra8.8b1`
+`zimbra-apache-components : 2.0.4-1zimbra8.8b1`
 
-`zimbra-spell-components : 2.0.3-1zimbra8.8b1`
+`zimbra-spell-components : 2.0.4-1zimbra8.8b1`
 
 `zimbra-snmp-components : 1.0.3-1zimbra8.7b1`
 
-`zimbra-mta-components : 1.0.10-1zimbra8.8b1`
+`zimbra-mta-components : 1.0.11-1zimbra8.8b1`
 
-`zimbra-core-components : 3.0.2-1zimbra8.8b1`
+`zimbra-core-components : 3.0.3-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.8-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 9.0.0.1611806590.p11-1`
+`zimbra-proxy-patch : 9.0.0.1616043862.p13-1`
 
-`zimbra-common-core-jar : 9.0.0.1611805259-1`
+`zimbra-mta-patch : 9.0.0.1616043862.p13-1`
 
-`zimbra-mbox-store-libs  : 9.0.0.1611805410-1`
+`zimbra-common-core-jar : 9.0.0.1615970110-1`
+
+`zimbra-mbox-store-libs  : 9.0.0.1615887345-1`
 
 ## Enable FIPS Mode in RHEL6
 
