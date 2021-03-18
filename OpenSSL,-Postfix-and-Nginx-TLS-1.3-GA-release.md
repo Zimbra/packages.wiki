@@ -26,7 +26,7 @@ RHEL6
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/8815/rhel6`
+`baseurl=https://repo-dev.eng.zimbra.com/rpm/8815/rhel6`
 
 `gpgcheck=1`
 
@@ -42,7 +42,7 @@ RHEL7
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/8815/rhel7`
+`baseurl=https://repo-dev.eng.zimbra.com/rpm/8815/rhel7`
 
 `gpgcheck=1`
 
@@ -58,7 +58,7 @@ RHEL8
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/8815/rhel8`
+`baseurl=https://repo-dev.eng.zimbra.com/rpm/8815/rhel8`
 
 `gpgcheck=1`
 
@@ -76,7 +76,7 @@ RHEL6
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/90/rhel6`
+`baseurl=https://repo-dev.eng.zimbra.com/rpm/90/rhel6`
 
 `gpgcheck=1`
 
@@ -92,7 +92,7 @@ RHEL7
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/90/rhel7`
+`baseurl=https://repo-dev.eng.zimbra.com/rpm/90/rhel7`
 
 `gpgcheck=1`
 
@@ -108,7 +108,7 @@ RHEL8
 
 `name=Zimbra RPM Repository`
 
-`baseurl=https://repo.zimbra.com/rpm/90/rhel8`
+`baseurl=https://repo-dev.eng.zimbra.com/rpm/90/rhel8`
 
 `gpgcheck=1`
 
@@ -214,9 +214,9 @@ UBUNTU14
 
 `root@zimbra8815:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
-`deb     [arch=amd64] https://repo.zimbra.com/apt/8815 trusty zimbra`
+`deb     [arch=amd64] https://repo-dev.eng.zimbra.com/apt/8815 trusty zimbra`
 
-`deb-src [arch=amd64] https://repo.zimbra.com/apt/8815 trusty zimbra`
+`deb-src [arch=amd64] https://repo-dev.eng.zimbra.com/apt/8815 trusty zimbra`
 
 `EOF`
 
@@ -224,9 +224,9 @@ UBUNTU16
 
 `root@zimbra8815:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
-`deb     [arch=amd64] https://repo.zimbra.com/apt/8815 xenial zimbra`
+`deb     [arch=amd64] https://repo-dev.eng.zimbra.com/apt/8815 xenial zimbra`
 
-`deb-src [arch=amd64] https://repo.zimbra.com/apt/8815 xenial zimbra`
+`deb-src [arch=amd64] https://repo-dev.eng.zimbra.com/apt/8815 xenial zimbra`
 
 `EOF`
 
@@ -234,9 +234,9 @@ UBUNTU18
 
 `root@zimbra8815:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
-`deb     [arch=amd64] https://repo.zimbra.com/apt/8815 bionic zimbra`
+`deb     [arch=amd64] https://repo-dev.eng.zimbra.com/apt/8815 bionic zimbra`
 
-`deb-src [arch=amd64] https://repo.zimbra.com/apt/8815 bionic zimbra`
+`deb-src [arch=amd64] https://repo-dev.eng.zimbra.com/apt/8815 bionic zimbra`
 
 `EOF`
 
@@ -246,9 +246,9 @@ UBUNTU14
 
 `root@zimbra90:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
-`deb     [arch=amd64] https://repo.zimbra.com/apt/90 trusty zimbra`
+`deb     [arch=amd64] https://repo-dev.eng.zimbra.com/apt/90 trusty zimbra`
 
-`deb-src [arch=amd64] https://repo.zimbra.com/apt/90 trusty zimbra`
+`deb-src [arch=amd64] https://repo-dev.eng.zimbra.com/apt/90 trusty zimbra`
 
 `EOF`
 
@@ -256,9 +256,9 @@ UBUNTU16
 
 `root@zimbra90:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
-`deb     [arch=amd64] https://repo.zimbra.com/apt/90 xenial zimbra`
+`deb     [arch=amd64] https://repo-dev.eng.zimbra.com/apt/90 xenial zimbra`
 
-`deb-src [arch=amd64] https://repo.zimbra.com/apt/90 xenial zimbra`
+`deb-src [arch=amd64] https://repo-dev.eng.zimbra.com/apt/90 xenial zimbra`
 
 `EOF`
 
@@ -266,9 +266,9 @@ UBUNTU18
 
 `root@zimbra90:~/# cat > /etc/apt/sources.list.d/zimbra.list << EOF`
 
-`deb     [arch=amd64] https://repo.zimbra.com/apt/90 bionic zimbra`
+`deb     [arch=amd64] https://repo-dev.eng.zimbra.com/apt/90 bionic zimbra`
 
-`deb-src [arch=amd64] https://repo.zimbra.com/apt/90 bionic zimbra`
+`deb-src [arch=amd64] https://repo-dev.eng.zimbra.com/apt/90 bionic zimbra`
 
 `EOF`
 
