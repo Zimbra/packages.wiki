@@ -162,7 +162,7 @@ RHEL8
 
 * Then upgrade the packages:
 
-  `yum install zimbra-core-components zimbra-dnscache-components zimbra-mta-components zimbra-snmp-components`
+  `yum install zimbra-mta-patch zimbra-dnscache-components zimbra-snmp-components`
 
 * Restart ZCS as zimbra user:
 
@@ -179,7 +179,7 @@ RHEL8
 
 * Then upgrade the packages:
 
-  `yum install zimbra-apache-components zimbra-core-components zimbra-snmp-components zimbra-spell-components zimbra-store-components`
+  `yum install zimbra-patch zimbra-apache-components zimbra-snmp-components zimbra-spell-components`
 
 * Restart ZCS as zimbra user:
 
