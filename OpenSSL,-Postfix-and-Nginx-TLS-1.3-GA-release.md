@@ -435,7 +435,9 @@ UBUNTU18
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 8.8.15.1611806486.p18-1`
+`zimbra-proxy-patch : 8.8.15.1616046236.p20-1`
+
+`zimbra-mta-patch : 8.8.15.1616046236.p20-1`
 
 `zimbra-common-core-jar : 8.8.15.1615973182-1`
 
@@ -475,7 +477,7 @@ UBUNTU18
 
 `zimbra-openldap : 2.4.49-1zimbra8.8b4`
 
-`zimbra-opendkim : 2.10.3-1zimbra8.7b4`
+`zimbra-opendkim : 2.10.3-1zimbra8.7b5`
 
 `zimbra-clamav  : 0.102.2-1zimbra8.8b3`
 
@@ -503,35 +505,41 @@ UBUNTU18
 
 `zimbra-perl-innotop : 1.9.1-1zimbra8.7b3`
 
-`zimbra-httpd : 2.4.38-1zimbra8.7b3`
+`zimbra-httpd : 2.4.46-1zimbra8.7b3`
+
+`zimbra-php : 7.3.25-1zimbra8.7b3`
+
+`zimbra-postfix-logwatch : 1.40.03-1zimbra8.7b1`
 
 `zimbra-perl : 1.0.5-1zimbra8.7b1`
 
 `zimbra-dnscache-components : 1.0.2-1zimbra8.7b1`
 
-`zimbra-apache-components : 2.0.3-1zimbra8.8b1`
+`zimbra-apache-components : 2.0.4-1zimbra8.8b1`
 
-`zimbra-spell-components : 2.0.3-1zimbra8.8b1`
+`zimbra-spell-components : 2.0.4-1zimbra8.8b1`
 
 `zimbra-snmp-components : 1.0.3-1zimbra8.7b1`
 
-`zimbra-mta-components : 1.0.10-1zimbra8.8b1`
+`zimbra-mta-components : 1.0.11-1zimbra8.8b1`
 
-`zimbra-core-components : 3.0.2-1zimbra8.8b1`
+`zimbra-core-components : 3.0.3-1zimbra8.8b1`
 
-`zimbra-proxy-components : 1.0.7-1zimbra8.8b1`
+`zimbra-proxy-components : 1.0.8-1zimbra8.8b1`
 
 `zimbra-store-components : 1.0.3-1zimbra8.7b1`
 
 `zimbra-ldap-components : 1.0.6-1zimbra8.8b1`
 
-`zimbra-proxy-patch : 9.0.0.1611806590.p11-1`
+`zimbra-proxy-patch : 9.0.0.1616043862.p13-1`
 
-`zimbra-common-core-jar : 9.0.0.1611805259-1`
+`zimbra-mta-patch : 9.0.0.1616043862.p13-1`
 
-`zimbra-mbox-store-libs  : 9.0.0.1611805410-1`
+`zimbra-common-core-jar : 9.0.0.1615970110-1`
 
-## ZCS 8.8.15 OpenSSL and Postfix TLS 1.3 Beta Packages for RHEL8
+`zimbra-mbox-store-libs  : 9.0.0.1615887345-1`
+
+## ZCS 8.8.15 OpenSSL and Postfix TLS 1.3 Packages for RHEL8
 
 ### Package Name &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version
 
