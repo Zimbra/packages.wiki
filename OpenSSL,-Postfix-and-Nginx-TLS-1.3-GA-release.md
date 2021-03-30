@@ -437,9 +437,9 @@ UBUNTU18
 
 `zimbra-proxy-patch : 8.8.15.1616046236.p20-1`
 
-`zimbra-mta-patch : 8.8.15.1616046236.p20-1`
+`zimbra-mta-patch : 8.8.15.1616584097.p20-1`
 
-`zimbra-common-core-jar : 8.8.15.1615973182-1`
+`zimbra-common-core-jar : 8.8.15.1616580791-1`
 
 `zimbra-mbox-store-libs  : 8.8.15.1615887031-1`
 
@@ -627,9 +627,9 @@ UBUNTU18
 
 `zimbra-proxy-patch : 8.8.15.1616046236.p20-1`
 
-`zimbra-mta-patch : 8.8.15.1616046236.p20-1`
+`zimbra-mta-patch : 8.8.15.1616584097.p20-1`
 
-`zimbra-common-core-jar : 8.8.15.1615973182-1`
+`zimbra-common-core-jar : 8.8.15.1616580791-1`
 
 `zimbra-mbox-store-libs  : 8.8.15.1615887031-1`
 
@@ -721,9 +721,9 @@ UBUNTU18
 
 `zimbra-proxy-patch : 9.0.0.1616043862.p13-1`
 
-`zimbra-mta-patch : 9.0.0.1616043862.p13-1`
+`zimbra-mta-patch : 9.0.0.1616722362.p13-1`
 
-`zimbra-common-core-jar : 9.0.0.1615970110-1`
+`zimbra-common-core-jar : 9.0.0.1616698890-1`
 
 `zimbra-mbox-store-libs  : 9.0.0.1615887345-1`
 
