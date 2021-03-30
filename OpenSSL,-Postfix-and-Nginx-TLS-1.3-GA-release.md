@@ -399,7 +399,7 @@ UBUNTU18
 
 `zimbra-perl-xml-sax-expat : 0.51-1zimbra8.7b3`
 
-`zimbra-perl-xml-simple : 2.25-1zimbra8.7b3`
+`zimbra-perl-xml-simple : 2.25-1zimbra8.7b2`
 
 `zimbra-perl-mail-dkim : 0.40-1zimbra8.7b3`
 
