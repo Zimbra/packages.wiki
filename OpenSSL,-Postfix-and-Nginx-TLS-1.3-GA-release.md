@@ -533,9 +533,9 @@ UBUNTU18
 
 `zimbra-proxy-patch : 9.0.0.1616043862.p13-1`
 
-`zimbra-mta-patch : 9.0.0.1616043862.p13-1`
+`zimbra-mta-patch : 9.0.0.1616722362.p13-1`
 
-`zimbra-common-core-jar : 9.0.0.1615970110-1`
+`zimbra-common-core-jar : 9.0.0.1616698890-1`
 
 `zimbra-mbox-store-libs  : 9.0.0.1615887345-1`
 
