@@ -923,11 +923,8 @@ UBUNTU18
 
  1. Add `TLSv1.3` to exist `zimbraReverseProxySSLProtocols`
 
-    ` $  zmprov gcf zimbraReverseProxySSLProtocols `
+    ` $  zmprov mcf +zimbraReverseProxySSLProtocols TLSv1.3 `
 
-     ` zimbraReverseProxySSLProtocols: TLSv1 TLSv1.1 TLSv1.2`
-
-    ` $ zmprov mcf zimbraReverseProxySSLProtocols 'TLSv1 TLSv1.1 TLSv1.2 TLSv1.3' `
 
 2. Add TLSv1.3 cipher `TLS_AES_256_GCM_SHA384` to exist `zimbraReverseProxySSLCiphers`
 
