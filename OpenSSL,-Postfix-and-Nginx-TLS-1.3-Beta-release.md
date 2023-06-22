@@ -898,11 +898,9 @@ UBUNTU18
 
 ## Set below configurations after FIPS enabled
 
-1.  `$ zmlocalconfig -e ldap_starttls_supported=0`
+1.  `$ postconf -e "lmtp_tls_fingerprint_digest = sha256"`
 
-2.  `$ postconf -e "lmtp_tls_fingerprint_digest = sha256"`
-
-3.  `$ zmcontrol restart`
+2.  `$ zmcontrol restart`
 
 
 ## How to configure TLS 1.3
