@@ -51,6 +51,7 @@ deb [arch=amd64] https://repo.zimbra.com/apt/1000 focal zimbra
 deb-src [arch=amd64] https://repo.zimbra.com/apt/1000 focal zimbra
 deb [arch=amd64] https://repo.zimbra.com/apt/1000-ne focal zimbra
 deb-src [arch=amd64] https://repo.zimbra.com/apt/1000-ne focal zimbra
+deb [arch=amd64] https://repo.zimbra.com/apt/1010 focal zimbra
 EOF
 
 apt-get clean
@@ -75,5 +76,6 @@ make  #if something fails the make command will give more details than `make bui
 
 sleep 10
 
-make build
+make clean
+make
 ```
